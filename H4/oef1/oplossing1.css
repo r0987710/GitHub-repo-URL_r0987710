@@ -1,0 +1,39 @@
+
+hr{
+    border: 1px solid darkblue;
+}
+
+
+table#entiteit{
+    margin: 1px;
+    border: 1px solid gray;
+    border-collapse: collapse;
+}
+
+
+
+table#entiteit td{
+    padding: 15px;
+    border: 1px solid darkblue ;
+    text-align: center;
+    color: black;
+    background-color: white;
+
+
+}
+
+table#entiteit th{
+    padding: 15px;
+    border: 1px solid  gray;
+    text-align: center;
+    color: white;
+    background-color: darkblue;
+    
+
+}
+
+caption{
+   padding: 10px;
+   caption-side: bottom; 
+}
+

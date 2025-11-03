@@ -1,0 +1,30 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px
+
+}
+
+.col1{
+    color: white;
+    background-color: #009cab ;
+    text-align: center;
+    border: 1px solid black;
+    width: 75px;
+}
+
+table{
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+
+th, td{
+    text-align: center;
+    height: 50px;
+    border: 1px solid black;
+
+}
+
+.title{
+    background-color: orangered;
+    color: white;
+}

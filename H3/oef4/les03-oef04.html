@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <title>Les 05 - Oef 06</title>
+
+  <!--
+  1. Maak alle CSS aan in een style tag in je header.
+     a. Gebruik element selectors en pseudo klasses om alles in te stellen, behalve wanneer anders gevraagd.
+  -->
+  <style>
+    /* Implementatie van eis 3 (lijst zelf) */
+    /* 3a. Geen opsommingstekens
+       3b. Geen marge en padding
+       3c. Stel de 'overflow' in op verborgen
+       3d. De achtergrondkleur is '#333' */
+    ul {
+      list-style-type: none;   /* 3a */
+      margin: 0;               /* 3b */
+      padding: 0;              /* 3b */
+      overflow: hidden;        /* 3c */
+      background-color: #333;  /* 3d */
+    }
+
+    /* 4. De items in de list zweven naar links */
+    li {
+      float: left; /* 4 */
+    }
+
+    /* 5. De hyperlinks binnen de list items hebben volgende opmaak:
+         5a. De weergave is een block
+         5b. De tekst heeft een witte kleur en staat gecentreerd
+         5c. De padding is boven- en onderaan 14 pixels, links en rechts 16 pixels
+         5d. Zorg ervoor dat je link niet onderlijnd wordt */
+    li a {
+      display: block;         /* 5a */
+      color: white;           /* 5b */
+      text-align: center;     /* 5b */
+      padding: 14px 16px;     /* 5c */
+      text-decoration: none;  /* 5d */
+    }
+
+    /* 7. Zorg ervoor dat de links die in een list item zitten en niet in de klasse 'active'
+         zitten een achtergrondkleur krijgen van '#111' wanneer iemand er met de muis boven sleept. */
+    li a:hover:not(.active) {
+      background-color: #111; /* 7 */
+    }
+
+    /* 6. Maak een CSS-klasse 'active' voor het eerste item in je list,
+         stel die meteen in op je 'Home' item. Deze klasse stelt een achtergrondkleur in van '#04AA6D' */
+    .active {
+      background-color: #04AA6D; /* 6 */
+    }
+  </style>
+</head>
+<body>
+
+  <!--
+  2. De navigatie bestaat uit een ongeordende lijst met 4 items.
+     De href van de links hierachter verwijzen naar “#home”, “#news”, “#contact” en “#about”.
+     De 'active' klasse is meteen toegepast op het 'Home' item (eis 6 toepassing).
+  -->
+  <ul>
+    <li><!-- Home met class active volgens eis 6 --><a class="active" href="#home">Home</a></li>
+    <li><!-- News --><a href="#news">News</a></li>
+    <li><!-- Contact --><a href="#contact">Contact</a></li>
+    <li><!-- About --><a href="#about">About</a></li>
+  </ul>
+
+</body>
+</html>
+
+

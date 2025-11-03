@@ -1,0 +1,62 @@
+/* 1. Maak een nieuwe webpagina aan met als naam les04-oef04.html. */
+/* 2. Geef de body een font-family en een font grootte van 12 pixels. */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+}
+
+/* 3. De titel “Thomas More Kempen” is een h1 en heeft de oranje Thomas More kleur. De nadruk is ook vet. */
+h1 {
+    font-weight: bold;
+    color: #fa6432;
+}
+
+/* 4. De titel “Programmeren in dagonderwijs” is een h2. */
+h2 {
+    font-weight: normal;
+}
+
+/* 5. Maak een tabel met een lichtgrijze rand van 1 pixel breed. De eerste rij “Graduaat...” is de hoofding van de tabel. */
+table {
+    border: 1px solid lightgray;
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+/* 6. “Overzicht van de activiteiten” is de caption van de tabel. Geef dit een kleine font grootte en wat padding. De caption staat ook onderaan. */
+caption {
+    font-size: 11px;
+    padding: 10px;
+    caption-side: bottom;
+}
+
+/* 7. Plaats het logo van TM in de tabel en zorg wanneer je hierop klikt de website van Thomas More opent in een nieuw venster. De afbeelding is 150 pixels breed. Doe dit met een ID. */
+img#logo {
+    width: 150px;
+    height: auto;
+    display: block;
+}
+
+/* 8. Gebruik voor alle vetgedrukte woorden het font gewicht “bold” en los dit op via een klasse “nadruk”. */
+.nadruk {
+    font-weight: bold;
+}
+
+/* 9. Centreer alle waardes in de tabel en geef alle cellen een rand van 1 pixel lichtgrijs. De hoogte van iedere rij is 50 pixels. Geef een padding links en rechts van 15 pixels. */
+th,
+td {
+    border: 1px solid lightgray;
+    text-align: center;
+    height: 50px;
+    padding: 0 15px;
+}
+
+/* 10. De startdag is een handgeschreven lettertype (doe dit via Google fonts), heeft een oranje achtergrondkleur, witte letters en een font grootte van 32 pixels. */
+@import url('https://fonts.googleapis.com/css2?family=Satisfy&display=swap');
+
+.startdag {
+    background-color: #fa6432;
+    color: white;
+    font-family: 'Satisfy', cursive;
+    font-size: 32px;
+}
